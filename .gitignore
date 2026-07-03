@@ -1,0 +1,26 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# IDE / Editor Configurations
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Snapshot Images
+emergency_snapshot_*.jpg
+emergency_snapshot_*.jpeg
+
+# Compiled Models (Optional, but recommended to keep repo clean)
+# gesture_model.pkl
+# yolov8n.pt
